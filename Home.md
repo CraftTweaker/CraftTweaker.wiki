@@ -1,3 +1,1 @@
-CraftTweaker - Customized Minetweaker3 is a continuation of Minetweaker3 by StanH. According to the Minetweaker3 github readme.md I have to put the word, "Customized" in the mod name and mod jar, as I have done. CraftTweaker - Customized Minetweaker3 is updated for 1.10.2 and is more updated than the original Minetweaker3 mod by StanH which can be found here: [Github](https://github.com/stanhebben/MineTweaker3)
-
-Most of the information is the same in terms of how to use the mod, if you are unsure as to how to use this mod, I suggest you read through the tutorial here: http://minetweaker3.powerofbytes.com/wiki/Main_Page
+http://crafttweaker.readthedocs.io/en/latest/
