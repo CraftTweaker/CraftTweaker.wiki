@@ -1,1 +1,1 @@
-http://crafttweaker.readthedocs.io/en/latest/
+https://docs.blamejared.com
